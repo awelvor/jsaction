@@ -13,7 +13,7 @@ jobs:
         id: hello
         uses: awelvor/hello-world-javascript-action@0c1751985d0dc699c6a2847f9dfad43235584a3f
         with:
-          who-to-greet: Mona the Octocat
+          who-to-greet: Philippe
 
       # Use the output from the `hello` step
       - name: Get the output time
