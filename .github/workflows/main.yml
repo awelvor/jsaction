@@ -9,16 +9,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # To use this repository's private action,
-      # you must check out the repository
-      - name: Checkout
-        uses: actions/checkout@v6
-      - run: pwd
-      - run: ls
-
       - name: Hello world action step
-        uses: ./ # Uses an action in the root directory
         id: hello
+        uses: octocat/hello-world-javascript-action@1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b
         with:
           who-to-greet: Mona the Octocat
 
