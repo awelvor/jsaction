@@ -13,6 +13,8 @@ jobs:
       # you must check out the repository
       - name: Checkout
         uses: actions/checkout@v6
+      - run: pwd
+      - run: ls
 
       - name: Hello world action step
         uses: ./ # Uses an action in the root directory
